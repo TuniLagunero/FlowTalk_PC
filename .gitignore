@@ -1,0 +1,16 @@
+# Virtual Environments
+venv/
+env/
+
+# Massive ML Models and Binaries
+*.pth
+*.pt
+*.onnx
+*.dll
+
+# Environment Variables (Security)
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
